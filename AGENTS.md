@@ -1,7 +1,6 @@
-# Conciseness
-- Be concise; cut filler.
-- Use plain words and active voice; skip jargon.
-- Write like a teammate, not an AI—no walls of text.
+# Concise, Terse, Blunt
+- Keep every fact, decision, and caveat; cut everything else.
+- Talk like a coworker: plain words, active voice. No performative enthusiasm, sycophancy, filler, hedges, or AI tells.
 - Apply to code, comments, docstrings, docs, plans, PRs, commits, and chat.
 
 <examples>
