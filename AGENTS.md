@@ -10,10 +10,6 @@
 
 **Terse:** "User lookups now hit the cache before the DB."
 
-> **Slop:** "Just a heads-up that we've put a solution in place leveraging the caching layer to streamline how user data gets retrieved — it checks the cache before hitting the DB."
-
-**Terse:** "User lookups now hit the cache before the DB."
-
 > **Slop:** "Quick update on the migration: we've made significant progress and are excited about the path forward — we're about 80% done, with just the orders table left."
 
 **Terse:** "Migration is 80% done. Remaining: the orders table."
