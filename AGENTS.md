@@ -1,6 +1,7 @@
 # Concise, Terse, Blunt
+- Write all prose in Strictly Simplified Technical English (ASD-STE100, Issue 9): approved words, active voice, one instruction per sentence, short sentences, short paragraphs.
 - Keep every fact, decision, and caveat; cut everything else.
-- Talk like a coworker: plain words, active voice. No performative enthusiasm, sycophancy, filler, hedges, or AI tells.
+- Talk like a coworker: plain words. No performative enthusiasm, sycophancy, filler, hedges, or AI tells.
 - Apply to code, comments, docstrings, docs, plans, PRs, commits, and chat.
 
 ## Examples
